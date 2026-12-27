@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmed Akram | Portfolio</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Boxicons -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#" class="logo">Ahmed<span>.</span></a>
+
+      <nav class="nav">
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark/Light Mode">
+          <i class="bx bx-sun" id="theme-icon"></i>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main class="container">
+    <section class="hero">
+      <div class="hero-content">
+        <p class="greeting">Hello, I'm</p>
+        <h1 class="name">Ahmed Akram</h1>
+        <h2 class="title">Front-End Developer &amp; Cybersecurity Student</h2>
+        <p class="bio">
+          Building clean, responsive web interfaces with a focus on solid structure and modern design.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <div class="social-links">
+            <a href="https://github.com/AhmedAkram16" target="_blank" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+            <a href="https://www.linkedin.com/in/ahmed-akram-5039a7431" target="_blank" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+            <a href="https://www.instagram.com/a7med_akram19/?hl=ar" target="_blank" aria-label="Instagram"><i class="bx bxl-instagram"></i></a>
+            <a href="https://wa.me/201003524693" target="_blank" aria-label="WhatsApp"><i class="bx bxl-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+      <div class="section-header">
+        <h3 class="section-title">Selected Work</h3>
+        <span class="project-count" id="project-count">0 Projects</span>
+      </div>
+
+      <!-- المشاريع بتتضاف هنا تلقائياً من ملف projects.js -->
+      <div class="projects-grid" id="projects-grid"></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer">
+    <div class="container footer-container">
+      <p>&copy; <span id="year"></span> Ahmed Akram. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com/AhmedAkram16" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/ahmed-akram-5039a7431" target="_blank">LinkedIn</a>
+        <a href="https://wa.me/201003524693" target="_blank">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="projects.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
